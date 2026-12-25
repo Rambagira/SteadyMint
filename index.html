@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SteadyMint — Practical Personal Finance &amp; Money Skills</title>
+  <meta name="description" content="Clear, trustworthy guides on budgeting, saving, financial literacy, credit, and small-business money management." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- Google AdSense Auto Ads -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9666115145226151" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>SteadyMint</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="budgeting.html">Budgeting</a></li>
+        <li><a href="literacy.html">Literacy &amp; Credit</a></li>
+        <li><a href="small-business.html">Small Business</a></li>
+        <li><a href="money-management.html">Money Management</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Calm, Practical Money Guidance</span>
+          <h1>Build lasting financial habits without the jargon.</h1>
+          <p class="lead">
+            SteadyMint publishes clear, step-by-step guides on everyday budgeting, credit literacy, small-business cash flow, and smart money management.
+          </p>
+          <div class="hero-actions">
+            <a href="#library" class="btn btn-primary">Explore 36 Guides</a>
+            <a href="#calculator" class="btn btn-secondary">Try Budget Calculator</a>
+          </div>
+        </div>
+        <aside class="hero-stats" aria-label="Site highlights">
+          <h3>Inside SteadyMint</h3>
+          <div class="stat-list">
+            <div class="stat-item">
+              <span class="stat-label">In-Depth Guides</span>
+              <span class="stat-value">36 Articles</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Core Categories</span>
+              <span class="stat-value">4 Pillars</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Average Guide Depth</span>
+              <span class="stat-value">800+ Words</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Editorial Focus</span>
+              <span class="stat-value">100% Educational</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Featured &amp; Trending Guides</h2>
+            <p>Start with our most popular foundational reads.</p>
+          </div>
+        </div>
+        <div id="featured-grid" class="articles-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="calculator" style="background:#FFFFFF; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Interactive Budget &amp; Savings Calculator</h2>
+            <p>Test the 50/30/20 rule—or adjust the percentages to match your monthly reality.</p>
+          </div>
+        </div>
+        <div class="calculator-card">
+          <div class="calc-grid">
+            <div>
+              <div class="form-group">
+                <label for="calc-income">Monthly Take-Home Income ($)</label>
+                <input type="number" id="calc-income" value="3000" min="0" step="50" />
+              </div>
+              <div class="form-group">
+                <label for="calc-needs-pct">Needs Allocation (%)</label>
+                <input type="number" id="calc-needs-pct" value="50" min="0" max="100" />
+              </div>
+              <div class="form-group">
+                <label for="calc-wants-pct">Wants Allocation (%)</label>
+                <input type="number" id="calc-wants-pct" value="30" min="0" max="100" />
+              </div>
+              <div class="form-group">
+                <label for="calc-savings-pct">Savings &amp; Debt Payoff (%)</label>
+                <input type="number" id="calc-savings-pct" value="20" min="0" max="100" />
+              </div>
+              <div class="form-group">
+                <label for="calc-months">Savings Projection Horizon (Months)</label>
+                <input type="number" id="calc-months" value="12" min="1" max="120" />
+              </div>
+              <p id="calc-warning" style="display:none; color:#B45309; font-size:0.88rem; margin:0;"></p>
+            </div>
+            <div class="calc-results">
+              <h3>Your Monthly Plan</h3>
+              <div class="calc-row">
+                <span>Needs (Housing, Food, Bills)</span>
+                <strong id="out-needs">$1,500</strong>
+              </div>
+              <div class="calc-row">
+                <span>Wants (Dining, Lifestyle)</span>
+                <strong id="out-wants">$900</strong>
+              </div>
+              <div class="calc-row">
+                <span>Savings &amp; Debt Payoff</span>
+                <strong id="out-savings">$600</strong>
+              </div>
+              <div class="calc-row" style="margin-top:0.5rem;">
+                <span>Projected Total Saved</span>
+                <span class="calc-total" id="out-projected">$7,200</span>
+              </div>
+              <div class="progress-bar" aria-hidden="true">
+                <div id="bar-needs" class="progress-needs" style="width:50%"></div>
+                <div id="bar-wants" class="progress-wants" style="width:30%"></div>
+                <div id="bar-savings" class="progress-savings" style="width:20%"></div>
+              </div>
+              <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.85rem; margin-bottom:0;">
+                For educational planning only (excludes investment returns and inflation).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="library">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Full Article Library</h2>
+            <p>Search or filter across all 36 practical personal finance guides.</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-box">
+            <input type="search" id="article-search" placeholder="Search guides (e.g., emergency fund, credit, pricing)..." aria-label="Search articles" />
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter by category">
+            <button class="pill active" data-filter="all">All (36)</button>
+            <button class="pill" data-filter="budgeting">Budgeting</button>
+            <button class="pill" data-filter="literacy">Literacy &amp; Credit</button>
+            <button class="pill" data-filter="small-business">Small Business</button>
+            <button class="pill" data-filter="money-management">Money Management</button>
+          </div>
+        </div>
+
+        <p id="results-count" class="results-count"></p>
+        <div id="articles-grid" class="articles-grid" data-category="all"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>SteadyMint</span>
+          </a>
+          <p style="font-size:0.9rem; max-width:290px;">
+            Practical, research-backed guides to help individuals and small business owners make calmer, smarter money decisions.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="budgeting.html">Budgeting &amp; Saving</a></li>
+            <li><a href="literacy.html">Financial Literacy &amp; Credit</a></li>
+            <li><a href="small-business.html">Small-Business Finances</a></li>
+            <li><a href="money-management.html">Smart Money Management</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About SteadyMint</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="disclaimer.html">Financial Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SteadyMint. All rights reserved.</span>
+        <span>Educational content only &mdash; not personalized financial advice.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/articles-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

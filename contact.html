@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — SteadyMint</title>
+  <meta name="description" content="Get in touch with the SteadyMint editorial team for feedback, topic suggestions, or corrections." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9666115145226151" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SteadyMint</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="budgeting.html">Budgeting</a></li>
+        <li><a href="literacy.html">Literacy &amp; Credit</a></li>
+        <li><a href="small-business.html">Small Business</a></li>
+        <li><a href="money-management.html">Money Management</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="category-hero">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1>Get in Touch With SteadyMint</h1>
+      <p>Have a question about one of our guides, spot an error in a formula, or want to suggest a personal finance topic? Send us a note below.</p>
+    </div>
+  </section>
+
+  <main class="article-layout">
+    <div class="calculator-card">
+      <form name="steadymint-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="steadymint-contact" />
+        <p style="display:none;">
+          <label>Do not fill this out: <input name="bot-field" /></label>
+        </p>
+
+        <div class="form-group">
+          <label for="contact-name">Your Name</label>
+          <input type="text" id="contact-name" name="name" placeholder="Jane Doe" required />
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">Email Address</label>
+          <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="contact-topic">Subject</label>
+          <select id="contact-topic" name="topic">
+            <option value="General Feedback">General Feedback</option>
+            <option value="Topic Suggestion">Suggest a Guide Topic</option>
+            <option value="Correction">Report a Correction</option>
+            <option value="Partnership">Editorial / Press Inquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+
+    <div class="article-disclaimer">
+      <strong>Note:</strong> SteadyMint cannot provide personalized financial, investment, tax, or legal advice via email or this contact form. Please consult a qualified, licensed professional in your jurisdiction for advice tailored to your situation.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; 2026 SteadyMint. <a href="index.html" style="color:#CBD5E1;">Home</a> &middot; <a href="about.html" style="color:#CBD5E1;">About</a> &middot; <a href="privacy.html" style="color:#CBD5E1;">Privacy</a> &middot; <a href="terms.html" style="color:#CBD5E1;">Terms</a> &middot; <a href="disclaimer.html" style="color:#CBD5E1;">Disclaimer</a></span>
+        <span>Educational content only.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

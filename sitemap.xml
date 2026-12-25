@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Core Pages -->
+  <url><loc>https://steadymint.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://steadymint.netlify.app/budgeting.html</loc><priority>0.9</priority></url>
+  <url><loc>https://steadymint.netlify.app/literacy.html</loc><priority>0.9</priority></url>
+  <url><loc>https://steadymint.netlify.app/small-business.html</loc><priority>0.9</priority></url>
+  <url><loc>https://steadymint.netlify.app/money-management.html</loc><priority>0.9</priority></url>
+  <url><loc>https://steadymint.netlify.app/about.html</loc><priority>0.6</priority></url>
+  <url><loc>https://steadymint.netlify.app/contact.html</loc><priority>0.6</priority></url>
+  <url><loc>https://steadymint.netlify.app/privacy.html</loc><priority>0.4</priority></url>
+  <url><loc>https://steadymint.netlify.app/terms.html</loc><priority>0.4</priority></url>
+  <url><loc>https://steadymint.netlify.app/disclaimer.html</loc><priority>0.4</priority></url>
+
+  <!-- Budgeting & Saving (9) -->
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/50-30-20-budget-rule.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/zero-based-budgeting.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/build-emergency-fund.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/sinking-funds-vs-emergency-funds.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/30-day-spending-reset.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/budget-irregular-income.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/pay-yourself-first.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/envelope-budgeting-digital.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/budgeting/household-budget-partners.html</loc><priority>0.8</priority></url>
+
+  <!-- Financial Literacy & Credit (9) -->
+  <url><loc>https://steadymint.netlify.app/articles/literacy/how-credit-scores-work.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/literacy/compound-interest-demystified.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/literacy/good-debt-vs-bad-debt.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/literacy/inflation-and-purchasing-power.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/literacy/reading-a-loan-agreement.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/literacy/simple-vs-compound-interest.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/literacy/net-worth-101.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/literacy/fixed-vs-variable-rates.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/literacy/understanding-insurance-basics.html</loc><priority>0.8</priority></url>
+
+  <!-- Small-Business Finances (9) -->
+  <url><loc>https://steadymint.netlify.app/articles/small-business/separate-personal-business-finances.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/small-business/cash-flow-management.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/small-business/pricing-for-profit-margins.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/small-business/weekly-bookkeeping-routine.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/small-business/business-working-capital-buffer.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/small-business/break-even-analysis.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/small-business/managing-invoices-late-payments.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/small-business/bootstrapping-vs-borrowing.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/small-business/tracking-business-expenses.html</loc><priority>0.8</priority></url>
+
+  <!-- Smart Money Management (9) -->
+  <url><loc>https://steadymint.netlify.app/articles/money-management/automating-your-finances.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/money-management/snowball-vs-avalanche.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/money-management/lifestyle-creep-explained.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/money-management/smart-financial-goals.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/money-management/quarterly-financial-checkup.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/money-management/decision-fatigue-and-money.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/money-management/planning-major-purchases.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/money-management/recover-after-financial-setback.html</loc><priority>0.8</priority></url>
+  <url><loc>https://steadymint.netlify.app/articles/money-management/personal-finance-filing-system.html</loc><priority>0.8</priority></url>
+</urlset>
