@@ -1,12 +1,12 @@
 /* ==========================================================================
    SteadyMint — Design System & Editorial Layout
-   Palette: Deep Emerald (#064E3B), Slate Navy (#0F172A), Amber (#D97706)
+   Palette: Deep Navy Blue (#1E3A8A), Royal Blue (#2563EB), Slate Navy (#0F172A), Amber (#D97706)
    ========================================================================== */
 
 :root {
-  --emerald: #064E3B;
-  --emerald-hover: #04392B;
-  --emerald-soft: #ECFDF5;
+  --emerald: #1E3A8A;
+  --emerald-hover: #1D4ED8;
+  --emerald-soft: #EFF6FF;
   --navy: #0F172A;
   --text: #334155;
   --text-muted: #64748B;
@@ -15,8 +15,8 @@
   --border: #E2E8F0;
   --amber: #D97706;
   --amber-soft: #FEF3C7;
-  --teal: #0D9488;
-  --teal-soft: #F0FDFA;
+  --teal: #2563EB;
+  --teal-soft: #EFF6FF;
 
   --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
@@ -425,7 +425,7 @@ img {
 .card-media {
   position: relative;
   aspect-ratio: 16 / 10;
-  background: linear-gradient(135deg, #064E3B 0%, #0D9488 100%);
+  background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
   overflow: hidden;
 }
 
@@ -557,7 +557,7 @@ img {
 
 .calc-results {
   background: var(--emerald-soft);
-  border: 1px solid #A7F3D0;
+  border: 1px solid #BFDBFE;
   border-radius: var(--radius-md);
   padding: 1.5rem;
 }
@@ -573,7 +573,7 @@ img {
   justify-content: space-between;
   align-items: center;
   padding: 0.65rem 0;
-  border-bottom: 1px solid rgba(6, 78, 59, 0.14);
+  border-bottom: 1px solid rgba(30, 58, 138, 0.14);
 }
 
 .calc-row:last-of-type {
@@ -590,7 +590,7 @@ img {
 .progress-bar {
   width: 100%;
   height: 10px;
-  background: #D1FAE5;
+  background: #DBEAFE;
   border-radius: 999px;
   overflow: hidden;
   display: flex;
@@ -679,7 +679,7 @@ img {
 
 .checklist-box {
   background: var(--teal-soft);
-  border: 1px solid #99F6E4;
+  border: 1px solid #BFDBFE;
   border-radius: var(--radius-md);
   padding: 1.5rem;
   margin: 2rem 0;
@@ -803,6 +803,290 @@ img {
   }
 
   .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   SteadyMint Modern Homepage Upgrade
+   ========================================================= */
+.sm-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+}
+
+.sm-brand-mark {
+  background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.22);
+}
+
+.sm-nav-links {
+  align-items: center;
+}
+
+.sm-nav-cta {
+  background: #EFF6FF;
+  color: #1E3A8A !important;
+  border: 1px solid #BFDBFE;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.sm-nav-cta:hover {
+  background: #DBEAFE;
+  transform: translateY(-1px);
+}
+
+/* Hero */
+.sm-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 4.5rem 0 5rem;
+  background-color: #FFFFFF;
+  background-image: radial-gradient(#E2E8F0 1px, transparent 1px);
+  background-size: 24px 24px;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.sm-hero-glow {
+  position: absolute;
+  top: -120px;
+  right: -80px;
+  width: 540px;
+  height: 540px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.16) 0%, rgba(59, 130, 246, 0) 70%);
+  pointer-events: none;
+}
+
+.sm-hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.sm-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #EFF6FF;
+  color: #1D4ED8;
+  border: 1px solid #BFDBFE;
+  padding: 0.38rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1.15rem;
+}
+
+.sm-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3B82F6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.22);
+}
+
+.sm-eyebrow-plain {
+  display: inline-block;
+  color: #2563EB;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.sm-hero-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2.25rem, 4.2vw, 3.35rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #0F172A;
+  margin: 0 0 1.15rem;
+}
+
+.sm-text-gradient {
+  background: linear-gradient(135deg, #1E3A8A 0%, #3B82F6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sm-hero-subtitle {
+  max-width: 540px;
+  margin-bottom: 1.75rem;
+}
+
+.sm-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 1.65rem;
+}
+
+.sm-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.sm-btn-primary {
+  background: linear-gradient(135deg, #1E3A8A 0%, #1D4ED8 100%);
+  box-shadow: 0 8px 20px rgba(30, 58, 138, 0.22);
+}
+
+.sm-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(30, 58, 138, 0.3);
+}
+
+.sm-btn-primary svg {
+  transition: transform 0.2s ease;
+}
+
+.sm-btn-primary:hover svg {
+  transform: translateX(3px);
+}
+
+.sm-btn-secondary:hover {
+  transform: translateY(-2px);
+}
+
+.sm-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: #475569;
+}
+
+.sm-trust-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+/* Upgraded "Inside SteadyMint" Card */
+.sm-stats-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  padding: 1.65rem;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08), 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+.sm-stats-head {
+  margin-bottom: 1rem;
+}
+
+.sm-card-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #2563EB;
+  margin-bottom: 0.15rem;
+}
+
+.sm-stats-head h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #0F172A;
+}
+
+.sm-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.sm-stat-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #64748B;
+  font-size: 0.9rem;
+}
+
+.sm-stat-row strong {
+  color: #0F172A;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-align: right;
+}
+
+.sm-card-link {
+  display: block;
+  text-align: center;
+  margin-top: 1.1rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid #E2E8F0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #1D4ED8;
+  text-decoration: none;
+}
+
+.sm-card-link:hover {
+  color: #1E3A8A;
+}
+
+/* Sections, Calculator & Toolbar */
+.sm-calc-band {
+  background: #F8FAFC;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.sm-calc-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
+}
+
+.sm-calc-results {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+}
+
+.sm-calc-total-row {
+  margin-top: 0.5rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #CBD5E1;
+}
+
+.sm-toolbar {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+
+@media (max-width: 900px) {
+  .sm-hero-grid {
     grid-template-columns: 1fr;
   }
 }
