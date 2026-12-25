@@ -1084,7 +1084,7 @@ img {
   padding: 1rem;
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
 }
-
+ 
 @media (max-width: 900px) {
   .sm-hero-grid {
     grid-template-columns: 1fr;
