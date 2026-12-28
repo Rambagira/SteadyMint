@@ -8,44 +8,44 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=2" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9666115145226151" crossorigin="anonymous"></script>
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" /></head>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
 <body>
-  <header class="site-header">
+  <header class="site-header sm-header">
     <div class="container nav-inner">
-      <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SteadyMint</span></a>
+      <a class="brand" href="index.html">
+        <span class="brand-mark sm-brand-mark">S</span>
+        <span>SteadyMint</span>
+      </a>
       <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
-      <ul class="nav-links">
+      <ul class="nav-links sm-nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="budgeting.html">Budgeting</a></li>
         <li><a href="literacy.html">Literacy &amp; Credit</a></li>
         <li><a href="small-business.html">Small Business</a></li>
         <li><a href="money-management.html">Money Management</a></li>
         <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="sm-nav-cta active">Contact</a></li>
       </ul>
     </div>
   </header>
 
   <section class="category-hero">
     <div class="container">
-      <span class="eyebrow">Contact</span>
+      <span class="sm-eyebrow" style="margin-bottom: 0.75rem;">
+        <span class="sm-eyebrow-dot"></span>
+        Contact
+      </span>
       <h1>Get in Touch With SteadyMint</h1>
       <p>Have a question about one of our guides, spot an error in a formula, or want to suggest a personal finance topic? Send us a note below.</p>
     </div>
   </section>
 
   <main class="article-layout">
-    <header class="article-header">
-      <span class="eyebrow">Get in Touch</span>
-      <h1>Contact SteadyMint</h1>
-      <p style="color: #475569; font-size: 1.05rem; margin-top: 0.75rem;">
-        Have a question about one of our guides, spotted a typo, or want to suggest a personal finance topic? Send us a note below and our editorial team will get back to you.
-      </p>
-    </header>
-
     <section class="article-content">
-      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="display: grid; gap: 1.1rem; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 1.75rem; margin-bottom: 2rem;">
+      <form name="contact" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" style="display: grid; gap: 1.1rem; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 1.75rem; margin-bottom: 2rem;">
         <input type="hidden" name="form-name" value="contact" />
         <p style="display: none;">
           <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
@@ -77,7 +77,7 @@
         </div>
 
         <div>
-          <button type="submit" class="btn btn-primary" style="cursor: pointer;">Send Message</button>
+          <button type="submit" class="btn btn-primary sm-btn sm-btn-primary" style="cursor: pointer;">Send Message</button>
         </div>
       </form>
 
